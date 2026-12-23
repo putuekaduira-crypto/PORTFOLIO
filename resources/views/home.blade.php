@@ -236,7 +236,7 @@
                 <span class="about-icon">@</span>
                 <div>
                     <h3>Email</h3>
-                    <p>emailkamu@gmail.com</p>
+                    <p>email@gmail.com</p>
                 </div>
             </a>
 
@@ -252,7 +252,7 @@
                 <span class="about-icon">IG</span>
                 <div>
                     <h3>Instagram</h3>
-                    <p>@usernamekamu</p>
+                    <p>@tueka.01</p>
                 </div>
             </a>
 
@@ -260,7 +260,7 @@
                 <span class="about-icon">GH</span>
                 <div>
                     <h3>GitHub</h3>
-                    <p>github.com/usernamekamu</p>
+                    <p>github.com/-</p>
                 </div>
             </a>
 
